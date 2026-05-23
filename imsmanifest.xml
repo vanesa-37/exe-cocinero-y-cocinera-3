@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-mpifhub4kwm9y"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-mpifhub4kwm9y">
+    <organization identifier="eXe-mpifhub4kwm9y" structure="hierarchical">
+      <title>El cocinero y la cocinera</title>
+      <item identifier="ITEM-page-mozjjqil-zik5n3h3s" identifierref="RES-page-mozjjqil-zik5n3h3s" isvisible="true">
+        <title>Inicio</title>
+      </item>
+      <item identifier="ITEM-page-mozjjqil-b9vmlm0j0" identifierref="RES-page-mozjjqil-b9vmlm0j0" isvisible="true">
+        <title>GUÍA DOCENTE SDA EL COCINERO Y LA COCINERA</title>
+        <item identifier="ITEM-page-mozjjqil-fj1n02fdc" identifierref="RES-page-mozjjqil-fj1n02fdc" isvisible="true">
+          <title>Justificación Didáctica</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-1hxf0o3e5" identifierref="RES-page-mozjjqil-1hxf0o3e5" isvisible="true">
+          <title>Referencia Curricular</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-megtu4whc" identifierref="RES-page-mozjjqil-megtu4whc" isvisible="true">
+          <title>Guía del uso para el aula</title>
+          <item identifier="ITEM-page-mozjjqil-g4g9c3l9e" identifierref="RES-page-mozjjqil-g4g9c3l9e" isvisible="true">
+            <title>Aspectos Metodológicos</title>
+          </item>
+          <item identifier="ITEM-page-mozjjqil-95pofqdei" identifierref="RES-page-mozjjqil-95pofqdei" isvisible="true">
+            <title>Documentos para el Alumnado</title>
+          </item>
+          <item identifier="ITEM-page-mozjjqil-ygy6hwaup" identifierref="RES-page-mozjjqil-ygy6hwaup" isvisible="true">
+            <title>Curación de Contenido</title>
+          </item>
+          <item identifier="ITEM-page-mozjjqil-fptd3xl4i" identifierref="RES-page-mozjjqil-fptd3xl4i" isvisible="true">
+            <title>Evaluación del Alumnado</title>
+          </item>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mozjjqil-0p1ri897c" identifierref="RES-page-mozjjqil-0p1ri897c" isvisible="true">
+        <title>SESIONES</title>
+        <item identifier="ITEM-page-mozjjqil-38grxi06y" identifierref="RES-page-mozjjqil-38grxi06y" isvisible="true">
+          <title>El mensaje secreto del chef Remy</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-clvqr8w1u" identifierref="RES-page-mozjjqil-clvqr8w1u" isvisible="true">
+          <title>¿ Somos cocineros?</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-s1umfil52" identifierref="RES-page-mozjjqil-s1umfil52" isvisible="true">
+          <title>Misión: Exploradores de Oficios</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-51plggeqf" identifierref="RES-page-mozjjqil-51plggeqf" isvisible="true">
+          <title>Exploración de la flora primaveral</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-yhvf7dl9w" identifierref="RES-page-mozjjqil-yhvf7dl9w" isvisible="true">
+          <title>Pringues y Sabores: Talleres Artísticos</title>
+        </item>
+        <item identifier="ITEM-page-mozjjqil-0zw8elcvx" identifierref="RES-page-mozjjqil-0zw8elcvx" isvisible="true">
+          <title>Producto Final: ¿ Con las manos en la masa?</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mozjjqil-j03wp84ob" identifierref="RES-page-mozjjqil-j03wp84ob" isvisible="true">
+        <title>Créditos</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mozjjqil-zik5n3h3s" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-b9vmlm0j0" type="webcontent" adlcp:scormtype="sco" href="html/guia-docente-sda-el-cocinero-y-la-cocinera.html">
+      <file href="html/guia-docente-sda-el-cocinero-y-la-cocinera.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-fj1n02fdc" type="webcontent" adlcp:scormtype="sco" href="html/justificacion-didactica.html">
+      <file href="html/justificacion-didactica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-1hxf0o3e5" type="webcontent" adlcp:scormtype="sco" href="html/referencia-curricular.html">
+      <file href="html/referencia-curricular.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-megtu4whc" type="webcontent" adlcp:scormtype="sco" href="html/guia-del-uso-para-el-aula.html">
+      <file href="html/guia-del-uso-para-el-aula.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-g4g9c3l9e" type="webcontent" adlcp:scormtype="sco" href="html/aspectos-metodologicos.html">
+      <file href="html/aspectos-metodologicos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-95pofqdei" type="webcontent" adlcp:scormtype="sco" href="html/documentos-para-el-alumnado.html">
+      <file href="html/documentos-para-el-alumnado.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-ygy6hwaup" type="webcontent" adlcp:scormtype="sco" href="html/curacion-de-contenido.html">
+      <file href="html/curacion-de-contenido.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-fptd3xl4i" type="webcontent" adlcp:scormtype="sco" href="html/evaluacion-del-alumnado.html">
+      <file href="html/evaluacion-del-alumnado.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-0p1ri897c" type="webcontent" adlcp:scormtype="sco" href="html/sesiones.html">
+      <file href="html/sesiones.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-38grxi06y" type="webcontent" adlcp:scormtype="sco" href="html/el-mensaje-secreto-del-chef-remy.html">
+      <file href="html/el-mensaje-secreto-del-chef-remy.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-clvqr8w1u" type="webcontent" adlcp:scormtype="sco" href="html/-somos-cocineros.html">
+      <file href="html/-somos-cocineros.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-s1umfil52" type="webcontent" adlcp:scormtype="sco" href="html/mision-exploradores-de-oficios.html">
+      <file href="html/mision-exploradores-de-oficios.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-51plggeqf" type="webcontent" adlcp:scormtype="sco" href="html/exploracion-de-la-flora-primaveral.html">
+      <file href="html/exploracion-de-la-flora-primaveral.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-yhvf7dl9w" type="webcontent" adlcp:scormtype="sco" href="html/pringues-y-sabores-talleres-artisticos.html">
+      <file href="html/pringues-y-sabores-talleres-artisticos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-0zw8elcvx" type="webcontent" adlcp:scormtype="sco" href="html/producto-final-con-las-manos-en-la-masa.html">
+      <file href="html/producto-final-con-las-manos-en-la-masa.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mozjjqil-j03wp84ob" type="webcontent" adlcp:scormtype="sco" href="html/creditos.html">
+      <file href="html/creditos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/24615dfb-cf9d-bfa1-c7e7-34a66a669e7a.pdf"/>
+      <file href="content/resources/5519933319_b294f59db4eb76d8f1a73763e43e261e_El_Cocinero_y_la_Cocinera.pdf"/>
+      <file href="content/resources/5953608d-4e82-0727-f735-7d81abb646ba.png"/>
+      <file href="content/resources/647ae21a-2a1e-f125-f370-db8ce3121e66.jpg"/>
+      <file href="content/resources/71195ea0-cf76-6f03-fdb2-94a209bf3f0b.jpg"/>
+      <file href="content/resources/cartel_sda.png"/>
+      <file href="content/resources/dae38f8c-6a00-cfe5-9714-4fecf4ddce8b.jpg"/>
+      <file href="content/resources/e7e564b3-6033-2509-e405-95e01788630e.jpg"/>
+      <file href="content/resources/guía de uso para el aula.jpg"/>
+      <file href="content/resources/imagen guia docente.jpg"/>
+      <file href="content/resources/justificación didáctica.jpg"/>
+      <file href="content/resources/sesiones.jpg"/>
+      <file href="idevices/download-source-file/download-package-licenses.png"/>
+      <file href="idevices/download-source-file/download-source-file.css"/>
+      <file href="idevices/download-source-file/download-source-file.js"/>
+      <file href="idevices/download-source-file/exequextsq.svg"/>
+      <file href="idevices/external-website/exequextsq.svg"/>
+      <file href="idevices/external-website/external-website.css"/>
+      <file href="idevices/external-website/external-website.js"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/elpx-manifest.js"/>
+      <file href="libs/exe_elpx_download/exe_elpx_download.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/fflate/fflate.umd.js"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/icons/activity.png"/>
+      <file href="theme/icons/agreement.png"/>
+      <file href="theme/icons/alert.png"/>
+      <file href="theme/icons/arts.png"/>
+      <file href="theme/icons/ask.png"/>
+      <file href="theme/icons/book.png"/>
+      <file href="theme/icons/calculate.png"/>
+      <file href="theme/icons/case.png"/>
+      <file href="theme/icons/chrono.png"/>
+      <file href="theme/icons/collaborative.png"/>
+      <file href="theme/icons/competencies.png"/>
+      <file href="theme/icons/diary.png"/>
+      <file href="theme/icons/diary_alt.png"/>
+      <file href="theme/icons/discuss.png"/>
+      <file href="theme/icons/download.png"/>
+      <file href="theme/icons/draw.png"/>
+      <file href="theme/icons/english.png"/>
+      <file href="theme/icons/experiment.png"/>
+      <file href="theme/icons/explore.png"/>
+      <file href="theme/icons/file.png"/>
+      <file href="theme/icons/gallery.png"/>
+      <file href="theme/icons/geography.png"/>
+      <file href="theme/icons/guide.png"/>
+      <file href="theme/icons/history.png"/>
+      <file href="theme/icons/info.png"/>
+      <file href="theme/icons/interactive.png"/>
+      <file href="theme/icons/letters.png"/>
+      <file href="theme/icons/listen.png"/>
+      <file href="theme/icons/math.png"/>
+      <file href="theme/icons/music.png"/>
+      <file href="theme/icons/nature.png"/>
+      <file href="theme/icons/objectives.png"/>
+      <file href="theme/icons/observe.png"/>
+      <file href="theme/icons/passport.png"/>
+      <file href="theme/icons/perform.png"/>
+      <file href="theme/icons/piece.png"/>
+      <file href="theme/icons/pieces.png"/>
+      <file href="theme/icons/play.png"/>
+      <file href="theme/icons/present.png"/>
+      <file href="theme/icons/reflection.png"/>
+      <file href="theme/icons/roadmap.png"/>
+      <file href="theme/icons/share.png"/>
+      <file href="theme/icons/sport.png"/>
+      <file href="theme/icons/start.png"/>
+      <file href="theme/icons/stop.png"/>
+      <file href="theme/icons/suitcase.png"/>
+      <file href="theme/icons/technology.png"/>
+      <file href="theme/icons/think.png"/>
+      <file href="theme/icons/think_alt.png"/>
+      <file href="theme/icons/video.png"/>
+      <file href="theme/img/icons.png"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>

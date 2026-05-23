@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605231613060V4WCE</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260523161306TW7YU4</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>El cocinero y la cocinera</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Vanesa Sanchez Martin</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Iniciamos esta SdA sobre la cocina para que los niños adquieran los distintos saberes básicos a través de la cotidianeidad de la actividad en sí. Está situación surge porque a la panadera del pueblo le ha llegado una carta misteriosa de un cocinero llamado Remy, de la película de Ratatouille, dirigida a nuestra clase y nos la ha traído. Remy quiere aprender a cocinar y nos invita a aprender a cocinar con él.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778403535227</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-zik5n3h3s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-zik5n3h3s</odePageId>
+      <odeBlockId>block-mozjjqil-795y0v4ys</odeBlockId>
+      <blockName>El Cocinero y la Cocinera</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-zik5n3h3s</odePageId>
+          <odeBlockId>block-mozjjqil-795y0v4ys</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqil-zphk3fedk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="asset://5953608d-4e82-0727-f735-7d81abb646ba.png" alt="cartel SdA" width="1414" height="2000" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"asset://5953608d-4e82-0727-f735-7d81abb646ba.png\" alt=\"cartel SdA\" width=\"1414\" height=\"2000\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-b9vmlm0j0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DOCENTE SDA EL COCINERO Y LA COCINERA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DOCENTE SDA EL COCINERO Y LA COCINERA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-b9vmlm0j0</odePageId>
+      <odeBlockId>block-mozjjqin-08lwjfqsr</odeBlockId>
+      <blockName></blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-b9vmlm0j0</odePageId>
+          <odeBlockId>block-mozjjqin-08lwjfqsr</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-ao1cpaorj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="asset://e7e564b3-6033-2509-e405-95e01788630e.jpg" title="GUÍA" width="1024" height="559" alt="GUÍA" /><br /></p>
+<p>Esta S.D.A tiene como principal propósito promover en el alumnado el consumo de alimentos saludables,  la adquisición de hábitos alimenticios adecuados y el conocimiento y respeto de la profesión del cocinero, para contribuir de manera positiva en la construcción y modelado del cuerpo del niño/a y en la mejora de su salud. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-ao1cpaorj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"asset://e7e564b3-6033-2509-e405-95e01788630e.jpg\" title=\"GUÍA\" width=\"1024\" height=\"559\" alt=\"GUÍA\" /><br /></p>\n<p>Esta S.D.A tiene como principal propósito promover en el alumnado el consumo de alimentos saludables,  la adquisición de hábitos alimenticios adecuados y el conocimiento y respeto de la profesión del cocinero, para contribuir de manera positiva en la construcción y modelado del cuerpo del niño/a y en la mejora de su salud. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-fj1n02fdc</odePageId>
+  <odeParentPageId>page-mozjjqil-b9vmlm0j0</odeParentPageId>
+  <pageName>Justificación Didáctica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-fj1n02fdc</odePageId>
+      <odeBlockId>block-mozjjqin-xs4hsniiz</odeBlockId>
+      <blockName></blockName>
+      <iconName>knowledge</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-fj1n02fdc</odePageId>
+          <odeBlockId>block-mozjjqin-xs4hsniiz</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-x7y3hrvti</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="asset://dae38f8c-6a00-cfe5-9714-4fecf4ddce8b.jpg" title="JUSTIFICACIÓN DIDÁCTICA" width="1024" height="559" alt="JUSTIFICACIÓN DIDÁCTICA" /></p>
+<p>En esta SdA se pretende que el alumno realice un <strong>taller de galletas</strong> , para ello a través de nuestra carta motivadora los niños/as investigarán sobre que es un cocinero, donde trabajan, buscaremos frutos de la primavera para posteriormente realizar un taller con estas frutas y para finalizar nos pondremos manos a la obra con la realización de diversos talleres (gorro de cocinero, receta de cocina, ingredientes)…,para la elaboración de nuestro producto final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-x7y3hrvti","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"asset://dae38f8c-6a00-cfe5-9714-4fecf4ddce8b.jpg\" title=\"JUSTIFICACIÓN DIDÁCTICA\" width=\"1024\" height=\"559\" alt=\"JUSTIFICACIÓN DIDÁCTICA\" /></p>\n<p>En esta SdA se pretende que el alumno realice un <strong>taller de galletas</strong> , para ello a través de nuestra carta motivadora los niños/as investigarán sobre que es un cocinero, donde trabajan, buscaremos frutos de la primavera para posteriormente realizar un taller con estas frutas y para finalizar nos pondremos manos a la obra con la realización de diversos talleres (gorro de cocinero, receta de cocina, ingredientes)…,para la elaboración de nuestro producto final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-1hxf0o3e5</odePageId>
+  <odeParentPageId>page-mozjjqil-b9vmlm0j0</odeParentPageId>
+  <pageName>Referencia Curricular</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Referencia Curricular</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-1hxf0o3e5</odePageId>
+      <odeBlockId>block-mozjjqin-bjiav95ag</odeBlockId>
+      <blockName></blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-1hxf0o3e5</odePageId>
+          <odeBlockId>block-mozjjqin-bjiav95ag</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-qtalgs41u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>A continuación se incluyen las<a href="https://docs.google.com/document/d/1Ys_-yVB3mzgyxd1l7kV3SbJzp68j8txwMdrVmse_TuU/edit?tab=t.0"> tareas asociadas a los criterios de evaluación </a>estipulados por la normativa vigente en la Comunidad Autónoma de Andalucía, trabajadas en este recurso.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>A continuación se incluyen las<a href=\"https://docs.google.com/document/d/1Ys_-yVB3mzgyxd1l7kV3SbJzp68j8txwMdrVmse_TuU/edit?tab=t.0\"> tareas asociadas a los criterios de evaluación </a>estipulados por la normativa vigente en la Comunidad Autónoma de Andalucía, trabajadas en este recurso.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-1hxf0o3e5</odePageId>
+      <odeBlockId>block-1779534680001-pszo2h6da</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-1hxf0o3e5</odePageId>
+          <odeBlockId>block-1779534680001-pszo2h6da</odeBlockId>
+          <odeIdeviceId>idevice-1779534679997-8h1h06kvb</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1Ys_-yVB3mzgyxd1l7kV3SbJzp68j8txwMdrVmse_TuU/edit?usp=sharing" size="3" width="600" height="500" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-megtu4whc</odePageId>
+  <odeParentPageId>page-mozjjqil-b9vmlm0j0</odeParentPageId>
+  <pageName>Guía del uso para el aula</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía del uso para el aula</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-megtu4whc</odePageId>
+      <odeBlockId>block-1779535102131-m6eewxw1g</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-megtu4whc</odePageId>
+          <odeBlockId>block-1779535102131-m6eewxw1g</odeBlockId>
+          <odeIdeviceId>idevice-1779535102128-ktho3vbvf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="asset://71195ea0-cf76-6f03-fdb2-94a209bf3f0b.jpg" title="GUÍA USO AULA" width="1024" height="559" alt="GUÍA USO AULA" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779535102128-ktho3vbvf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"asset://71195ea0-cf76-6f03-fdb2-94a209bf3f0b.jpg\" title=\"GUÍA USO AULA\" width=\"1024\" height=\"559\" alt=\"GUÍA USO AULA\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-g4g9c3l9e</odePageId>
+  <odeParentPageId>page-mozjjqil-megtu4whc</odeParentPageId>
+  <pageName>Aspectos Metodológicos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aspectos Metodológicos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-g4g9c3l9e</odePageId>
+      <odeBlockId>block-mozjjqin-3bkqcohtc</odeBlockId>
+      <blockName></blockName>
+      <iconName>puzzle</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-g4g9c3l9e</odePageId>
+          <odeBlockId>block-mozjjqin-3bkqcohtc</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-polme2zd5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p>Si quieres conocer más sobre el marco pedagógico de la SdA en el que se enmarca este recurso, <a href="https://canva.link/8o4izd79marui7f">haz clic aquí </a>para acceder a la infografía general de la SdA.</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHNzHEE88/f9BG_PqAzKF5UTa0XYXZHg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHNzHEE88/f9BG_PqAzKF5UTa0XYXZHg/view?utm_content=DAHHNzHEE88&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">infografía Sda</a> de lapulianera</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-polme2zd5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p>Si quieres conocer más sobre el marco pedagógico de la SdA en el que se enmarca este recurso, <a href=\"https://canva.link/8o4izd79marui7f\">haz clic aquí </a>para acceder a la infografía general de la SdA.</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHNzHEE88/f9BG_PqAzKF5UTa0XYXZHg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHNzHEE88/f9BG_PqAzKF5UTa0XYXZHg/view?utm_content=DAHHNzHEE88&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">infografía Sda</a> de lapulianera</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-95pofqdei</odePageId>
+  <odeParentPageId>page-mozjjqil-megtu4whc</odeParentPageId>
+  <pageName>Documentos para el Alumnado</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Documentos para el Alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-95pofqdei</odePageId>
+      <odeBlockId>block-mozjjqin-3x38br97n</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-95pofqdei</odePageId>
+          <odeBlockId>block-mozjjqin-3x38br97n</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-347yhysib</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se incluye la <a href="https://canva.link/hp5evw5evn9bww0">línea temporal</a> que aportará las tareas a realizar por el alumnado, una estimación de la temporalización recomendada para cada sesión, agrupamientos, herramientas que utilizarán de manera colaborativa, los espacios, los recursos técnicos,... de la secuencia didáctica que sigue esta SdA.</p>
+<p>También se incluye una <a href="https://canva.link/v2mu7zbdwm2770x">infografía sobre la ciberseguridad</a> con pautas a seguir por el alumnado.</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHH-HlJafA/NF_j3Dry7Ds4o8_nnWyWGw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHH-HlJafA/NF_j3Dry7Ds4o8_nnWyWGw/view?utm_content=DAHH-HlJafA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Copia de Mapa mental "El cocinero y la cocinera"</a> de lapulianera</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAGWukHNvJc/zxXlmPPfqaoR2yztQwuomw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAGWukHNvJc/zxXlmPPfqaoR2yztQwuomw/view?utm_content=DAGWukHNvJc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Infografía CIBERSEGURIDAD</a> de lapulianera</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-347yhysib","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se incluye la <a href=\"https://canva.link/hp5evw5evn9bww0\">línea temporal</a> que aportará las tareas a realizar por el alumnado, una estimación de la temporalización recomendada para cada sesión, agrupamientos, herramientas que utilizarán de manera colaborativa, los espacios, los recursos técnicos,... de la secuencia didáctica que sigue esta SdA.</p>\n<p>También se incluye una <a href=\"https://canva.link/v2mu7zbdwm2770x\">infografía sobre la ciberseguridad</a> con pautas a seguir por el alumnado.</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHH-HlJafA/NF_j3Dry7Ds4o8_nnWyWGw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHH-HlJafA/NF_j3Dry7Ds4o8_nnWyWGw/view?utm_content=DAHH-HlJafA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Copia de Mapa mental \"El cocinero y la cocinera\"</a> de lapulianera</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAGWukHNvJc/zxXlmPPfqaoR2yztQwuomw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAGWukHNvJc/zxXlmPPfqaoR2yztQwuomw/view?utm_content=DAGWukHNvJc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Infografía CIBERSEGURIDAD</a> de lapulianera</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-ygy6hwaup</odePageId>
+  <odeParentPageId>page-mozjjqil-megtu4whc</odeParentPageId>
+  <pageName>Curación de Contenido</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de Contenido</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-ygy6hwaup</odePageId>
+      <odeBlockId>block-mozjjqin-fid1kbu65</odeBlockId>
+      <blockName>Curación de Contenido</blockName>
+      <iconName>footprints</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-ygy6hwaup</odePageId>
+          <odeBlockId>block-mozjjqin-fid1kbu65</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-rc4k16s2y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En primer lugar adjunto un enlace a PADLET . En este incorporo canciones, blogs de utilidad, cuentos y material descargado útil para trabajar en mi aula sobre la Situación de aprendizaje " El cocinero y la cocinera".</p>
+<p><a href="https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c">https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c</a></p>
+<p> </p>
+<p>En segundo lugar adjunto un enlace a <a href="https://vanesa-sanchez-martin.symbaloo.com/home/mix/13eOcXP5Na" title="">SYMBALOO,</a> donde incorporo aquellos recursos que empleo en mi rutina diaria, tanto en asambleas como a lo largo de la jornada escolar.</p>
+<p><br /></p>
+<p><br /></p>
+<div class="padlet-slideshow-embed" style="width: 720px; height: 480px;">
+<p style="padding: 0; margin: 0; width: 100%; height: 100%;"><iframe width="100" height="100" style="width: 100%; height: 100%; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/ej87nso5gqvkef0c/slideshow?autoplay=0&amp;loop=0&amp;duration=auto" frameborder="0" allow="clipboard-write"></iframe></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-rc4k16s2y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En primer lugar adjunto un enlace a PADLET . En este incorporo canciones, blogs de utilidad, cuentos y material descargado útil para trabajar en mi aula sobre la Situación de aprendizaje \" El cocinero y la cocinera\".</p>\n<p><a href=\"https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c\">https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c</a></p>\n<p> </p>\n<p>En segundo lugar adjunto un enlace a <a href=\"https://vanesa-sanchez-martin.symbaloo.com/home/mix/13eOcXP5Na\" title=\"\">SYMBALOO,</a> donde incorporo aquellos recursos que empleo en mi rutina diaria, tanto en asambleas como a lo largo de la jornada escolar.</p>\n<p><br /></p>\n<p><br /></p>\n<div class=\"padlet-slideshow-embed\" style=\"width: 720px; height: 480px;\">\n<p style=\"padding: 0; margin: 0; width: 100%; height: 100%;\"><iframe width=\"100\" height=\"100\" style=\"width: 100%; height: 100%; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/ej87nso5gqvkef0c/slideshow?autoplay=0&amp;loop=0&amp;duration=auto\" frameborder=\"0\" allow=\"clipboard-write\"></iframe></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-fptd3xl4i</odePageId>
+  <odeParentPageId>page-mozjjqil-megtu4whc</odeParentPageId>
+  <pageName>Evaluación del Alumnado</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación del Alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-fptd3xl4i</odePageId>
+      <odeBlockId>block-mozjjqin-8ditgozam</odeBlockId>
+      <blockName>Evaluación del Alumnado</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-fptd3xl4i</odePageId>
+          <odeBlockId>block-mozjjqin-8ditgozam</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-4j0hk49mq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Adjunto en primer lugar la escala de observación con la que llevaré a cabo la evaluación de mi alumnado.</p>
+<p><a href="https://canva.link/263e63cwdv763oh">https://canva.link/263e63cwdv763oh</a></p>
+<p>En segundo lugar adjunto un registro anecdótico.</p>
+<p><a href="https://canva.link/kxm523ysgcc2mce">https://canva.link/kxm523ysgcc2mce</a></p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHJMYLvGJU/tepTnp5UhOLuzl_qQcbCEQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHJMYLvGJU/tepTnp5UhOLuzl_qQcbCEQ/view?utm_content=DAHJMYLvGJU&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">escala de observación: evaluación de competencias</a> de lapulianera</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHJMXE3td8/drSnvW_47EF1WLghGKmUTg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHJMXE3td8/drSnvW_47EF1WLghGKmUTg/view?utm_content=DAHJMXE3td8&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">REGISTRO ANECDÓTICO</a> de lapulianera</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-4j0hk49mq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Adjunto en primer lugar la escala de observación con la que llevaré a cabo la evaluación de mi alumnado.</p>\n<p><a href=\"https://canva.link/263e63cwdv763oh\">https://canva.link/263e63cwdv763oh</a></p>\n<p>En segundo lugar adjunto un registro anecdótico.</p>\n<p><a href=\"https://canva.link/kxm523ysgcc2mce\">https://canva.link/kxm523ysgcc2mce</a></p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHJMYLvGJU/tepTnp5UhOLuzl_qQcbCEQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHJMYLvGJU/tepTnp5UhOLuzl_qQcbCEQ/view?utm_content=DAHJMYLvGJU&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">escala de observación: evaluación de competencias</a> de lapulianera</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHJMXE3td8/drSnvW_47EF1WLghGKmUTg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHJMXE3td8/drSnvW_47EF1WLghGKmUTg/view?utm_content=DAHJMXE3td8&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">REGISTRO ANECDÓTICO</a> de lapulianera</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-0p1ri897c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SESIONES</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIONES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-0p1ri897c</odePageId>
+      <odeBlockId>block-1779535172239-18gulw0oe</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-0p1ri897c</odePageId>
+          <odeBlockId>block-1779535172239-18gulw0oe</odeBlockId>
+          <odeIdeviceId>idevice-1779535172234-xs8x8rp2o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="asset://647ae21a-2a1e-f125-f370-db8ce3121e66.jpg" title="SESIONES" width="1024" height="559" alt="SESIONES" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779535172234-xs8x8rp2o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"asset://647ae21a-2a1e-f125-f370-db8ce3121e66.jpg\" title=\"SESIONES\" width=\"1024\" height=\"559\" alt=\"SESIONES\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-38grxi06y</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>El mensaje secreto del chef Remy</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El mensaje secreto del chef Remy</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-38grxi06y</odePageId>
+      <odeBlockId>block-mozjjqin-mhcpphvdp</odeBlockId>
+      <blockName>El mensaje secreto del Chef Remy</blockName>
+      <iconName>bulb</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-38grxi06y</odePageId>
+          <odeBlockId>block-mozjjqin-mhcpphvdp</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqin-pqh8o1dff</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p style="text-align: right;"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Duración:</strong>  1 sesión </p>
+<p>Recibimos una <a href="https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c/wish/9kmlZVpr9Ym0apgV">carta de Remy</a>, la cual nos la trae la cocinera del colegio, pidiéndonos ayuda para enseñarle a cocinar. Aceptamos a ayudarle y nos ponemos manos a la obra.</p>
+<p>Esta actividad se realizará en el aula.</p>
+<p>Recursos y herramientas que vamos a implementar son: material escolar y pizarra digital.</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 141.4141%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHnKVZL7s/cN3cJ7IUwA3RPCdbwKWIgQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHnKVZL7s/cN3cJ7IUwA3RPCdbwKWIgQ/view?utm_content=DAHHnKVZL7s&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Cartel para Clase Frases de Motivación Inspiración Alegre Divertido Multicolor</a> de lapulianera</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqin-pqh8o1dff","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p style=\"text-align: right;\"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Duración:</strong>  1 sesión </p>\n<p>Recibimos una <a href=\"https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c/wish/9kmlZVpr9Ym0apgV\">carta de Remy</a>, la cual nos la trae la cocinera del colegio, pidiéndonos ayuda para enseñarle a cocinar. Aceptamos a ayudarle y nos ponemos manos a la obra.</p>\n<p>Esta actividad se realizará en el aula.</p>\n<p>Recursos y herramientas que vamos a implementar son: material escolar y pizarra digital.</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 141.4141%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHnKVZL7s/cN3cJ7IUwA3RPCdbwKWIgQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHnKVZL7s/cN3cJ7IUwA3RPCdbwKWIgQ/view?utm_content=DAHHnKVZL7s&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Cartel para Clase Frases de Motivación Inspiración Alegre Divertido Multicolor</a> de lapulianera</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-clvqr8w1u</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>¿ Somos cocineros?</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿ Somos cocineros?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-clvqr8w1u</odePageId>
+      <odeBlockId>block-mozjjqio-s3vpqes14</odeBlockId>
+      <blockName>¿Somos Cocineros?</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-clvqr8w1u</odePageId>
+          <odeBlockId>block-mozjjqio-s3vpqes14</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqio-zfq6a6qyx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: right;"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Tiempo:</strong> 4sesiones.</p>
+<p>Para empezar la sesión bailaremos una<a href="https://www.youtube.com/watch?v=FPZhCp5pOFE" title=""> canción del baile de la fruta</a> para motivar.</p>
+<p>Trabajaremos la vestimenta del cocinero/a y nos elaboraremos el delantal y nuestro gorro de cocinero. Visitaremos la cocina del colegio.</p>
+<p>Después, visualizaremos un cuento titulado<a href="https://www.youtube.com/watch?v=zGEUlmmLRHE" title=""> "LAS VERDURAS FURIOSAS".</a></p>
+<p>El espacio utilizado será el aula del colegio y la cocina del comedor escolar.</p>
+<p>Los recursos y herramientas que vamos a utilizar en esta tarea son: Enlaces a youtube, pizarra digital, bits de inteligencia, libros de la biblioteca del aula y aportados por las familias.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/FPZhCp5pOFE?si=q2KnuI-4KVa8kziy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/zGEUlmmLRHE?si=dAk-tQXZcF-0ZnKF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqio-zfq6a6qyx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: right;\"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Tiempo:</strong> 4sesiones.</p>\n<p>Para empezar la sesión bailaremos una<a href=\"https://www.youtube.com/watch?v=FPZhCp5pOFE\" title=\"\"> canción del baile de la fruta</a> para motivar.</p>\n<p>Trabajaremos la vestimenta del cocinero/a y nos elaboraremos el delantal y nuestro gorro de cocinero. Visitaremos la cocina del colegio.</p>\n<p>Después, visualizaremos un cuento titulado<a href=\"https://www.youtube.com/watch?v=zGEUlmmLRHE\" title=\"\"> \"LAS VERDURAS FURIOSAS\".</a></p>\n<p>El espacio utilizado será el aula del colegio y la cocina del comedor escolar.</p>\n<p>Los recursos y herramientas que vamos a utilizar en esta tarea son: Enlaces a youtube, pizarra digital, bits de inteligencia, libros de la biblioteca del aula y aportados por las familias.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/FPZhCp5pOFE?si=q2KnuI-4KVa8kziy\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/zGEUlmmLRHE?si=dAk-tQXZcF-0ZnKF\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-s1umfil52</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>Misión: Exploradores de Oficios</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Misión: Exploradores de Oficios</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-s1umfil52</odePageId>
+      <odeBlockId>block-mozjjqio-5nkhs0zin</odeBlockId>
+      <blockName>Misión: exploradores de oficios</blockName>
+      <iconName>gears</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-s1umfil52</odePageId>
+          <odeBlockId>block-mozjjqio-5nkhs0zin</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqio-1piqp8ybr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: right;"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Tiempo:</strong> 7 sesiones.</p>
+<p>Para motivar la actividad vamos a escuchar la canción de <a href="https://www.youtube.com/watch?v=y5BmNIBIADI&amp;list=RDy5BmNIBIADI&amp;start_radio=1" title="">"Es hora de poner la mesa".</a></p>
+<p>·Buscaremos imágenes de personas cocinando y las clasificaremos según muestren una cocina doméstica o profesional, si sin panaderos, pasteleros, cocineros...</p>
+<p>Posteriormente trabajaremos y visionaremos el cuento <a href="https://www.youtube.com/watch?v=bxvghxoDdlcÇ" title="">"Marcelina en la cocina".</a></p>
+<p>El espacio que vamos a utilizar es la cocina del comedor y el aula.</p>
+<p>Los recursos y herramientas utilizados son la pizarra digital. libros de la biblioteca de aula, material manipulativo, fichas y material escolar.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/y5BmNIBIADI?si=50DuBPgU-sheSYuz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/bxvghxoDdlc?si=6DO1XYynxh6Hkg5o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqio-1piqp8ybr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: right;\"><strong>Agrupamientos:</strong> gran grupo.<br /><strong>Tiempo:</strong> 7 sesiones.</p>\n<p>Para motivar la actividad vamos a escuchar la canción de <a href=\"https://www.youtube.com/watch?v=y5BmNIBIADI&amp;list=RDy5BmNIBIADI&amp;start_radio=1\" title=\"\">\"Es hora de poner la mesa\".</a></p>\n<p>·Buscaremos imágenes de personas cocinando y las clasificaremos según muestren una cocina doméstica o profesional, si sin panaderos, pasteleros, cocineros...</p>\n<p>Posteriormente trabajaremos y visionaremos el cuento <a href=\"https://www.youtube.com/watch?v=bxvghxoDdlcÇ\" title=\"\">\"Marcelina en la cocina\".</a></p>\n<p>El espacio que vamos a utilizar es la cocina del comedor y el aula.</p>\n<p>Los recursos y herramientas utilizados son la pizarra digital. libros de la biblioteca de aula, material manipulativo, fichas y material escolar.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/y5BmNIBIADI?si=50DuBPgU-sheSYuz\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/bxvghxoDdlc?si=6DO1XYynxh6Hkg5o\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-51plggeqf</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>Exploración de la flora primaveral</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Exploración de la flora primaveral</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-51plggeqf</odePageId>
+      <odeBlockId>block-mozjjqio-l0bpmmxb1</odeBlockId>
+      <blockName>Exploración de la flora primaveral</blockName>
+      <iconName>etwinning</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-51plggeqf</odePageId>
+          <odeBlockId>block-mozjjqio-l0bpmmxb1</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqio-2lhqkwfok</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: right;"><strong>Agrupamientos:</strong> en gran grupo y pequeños grupos.<br /><strong>Tiempo:</strong> 3 sesiones.</p>
+<p>Se buscarán diversos frutos de la primavera que expondremos en común en la asamblea y por rincones realizaremos diversos talleres. Posteriormente en el patio realizaremos la fiesta del primavera y degustaremos estos frutos.</p>
+<p>La canción que vamos a dramatizar es "<a href="https://www.youtube.com/watch?v=w88PyzeS9CA&amp;list=RDw88PyzeS9CA&amp;start_radio=1" title="">La Primavera</a>".</p>
+<p>El espacio utilizado es el patio del colegio y el aula de clase.</p>
+<p>Los recursos y herramientas utilizadas son la pizarra digital, biblioteca de centro y aula, fichas, bits de inteligencia de las frutas, canciones Youtube.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/w88PyzeS9CA?si=yuVxh27BuECRQCRy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqio-2lhqkwfok","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: right;\"><strong>Agrupamientos:</strong> en gran grupo y pequeños grupos.<br /><strong>Tiempo:</strong> 3 sesiones.</p>\n<p>Se buscarán diversos frutos de la primavera que expondremos en común en la asamblea y por rincones realizaremos diversos talleres. Posteriormente en el patio realizaremos la fiesta del primavera y degustaremos estos frutos.</p>\n<p>La canción que vamos a dramatizar es \"<a href=\"https://www.youtube.com/watch?v=w88PyzeS9CA&amp;list=RDw88PyzeS9CA&amp;start_radio=1\" title=\"\">La Primavera</a>\".</p>\n<p>El espacio utilizado es el patio del colegio y el aula de clase.</p>\n<p>Los recursos y herramientas utilizadas son la pizarra digital, biblioteca de centro y aula, fichas, bits de inteligencia de las frutas, canciones Youtube.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/w88PyzeS9CA?si=yuVxh27BuECRQCRy\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-yhvf7dl9w</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>Pringues y Sabores: Talleres Artísticos</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Pringues y Sabores: Talleres Artísticos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-yhvf7dl9w</odePageId>
+      <odeBlockId>block-mozjjqio-6dzc9b133</odeBlockId>
+      <blockName>Pringues y Sabores: Talleres Artísticos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-yhvf7dl9w</odePageId>
+          <odeBlockId>block-mozjjqio-6dzc9b133</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqio-rpgvquldw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: right;"><strong>Agrupamientos:</strong> en gran grupo y trabajo individualizado.<br /><strong>Tiempo:</strong> 8 sesiones.</p>
+<p style="text-align: left;">Para motivar la sesión escucharemos y dramatizaremos la canción de <a href="https://www.youtube.com/watch?v=iwsJ7H4ozHo&amp;list=RDiwsJ7H4ozHo&amp;start_radio=1" title="">"hornea, hornea la cocina".</a></p>
+<p>Se trabajará recetas, cantidades ,lista de la compra, ingredientes, etc, para llegar a nuestro producto final, que es la elaboración de galletas navideñas.</p>
+<p>También trabajaremos el cuento de <a href="https://www.youtube.com/watch?v=h6HRpwcl9gg" title="">"la pequeña oruga glotona"</a>, para trabajar la importancia de una alimentación saludable.</p>
+<p>Los espacios utilizados son el aula, el patio, la panadería y los locales del pueblo.</p>
+<p>Los recursos y herramientas empleados en esta tarea son enlaces a cANVA, pizarra digital, videos de Youtube y libros de manualidades del centro.</p>
+<p><br /></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/iwsJ7H4ozHo?si=k3yaf6_KQ5oi_eNp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/h6HRpwcl9gg?si=97Ntqek3DM49SKak" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqio-rpgvquldw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: right;\"><strong>Agrupamientos:</strong> en gran grupo y trabajo individualizado.<br /><strong>Tiempo:</strong> 8 sesiones.</p>\n<p style=\"text-align: left;\">Para motivar la sesión escucharemos y dramatizaremos la canción de <a href=\"https://www.youtube.com/watch?v=iwsJ7H4ozHo&amp;list=RDiwsJ7H4ozHo&amp;start_radio=1\" title=\"\">\"hornea, hornea la cocina\".</a></p>\n<p>Se trabajará recetas, cantidades ,lista de la compra, ingredientes, etc, para llegar a nuestro producto final, que es la elaboración de galletas navideñas.</p>\n<p>También trabajaremos el cuento de <a href=\"https://www.youtube.com/watch?v=h6HRpwcl9gg\" title=\"\">\"la pequeña oruga glotona\"</a>, para trabajar la importancia de una alimentación saludable.</p>\n<p>Los espacios utilizados son el aula, el patio, la panadería y los locales del pueblo.</p>\n<p>Los recursos y herramientas empleados en esta tarea son enlaces a cANVA, pizarra digital, videos de Youtube y libros de manualidades del centro.</p>\n<p><br /></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/iwsJ7H4ozHo?si=k3yaf6_KQ5oi_eNp\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/h6HRpwcl9gg?si=97Ntqek3DM49SKak\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-0zw8elcvx</odePageId>
+  <odeParentPageId>page-mozjjqil-0p1ri897c</odeParentPageId>
+  <pageName>Producto Final: ¿ Con las manos en la masa?</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final: ¿ Con las manos en la masa?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-0zw8elcvx</odePageId>
+      <odeBlockId>block-mozjjqio-74laajyri</odeBlockId>
+      <blockName>¿ Con las manos en la masa?</blockName>
+      <iconName>talk</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-0zw8elcvx</odePageId>
+          <odeBlockId>block-mozjjqio-74laajyri</odeBlockId>
+          <odeIdeviceId>idevice-mozjjqio-4on0haa4i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: right;"><strong title="5519933319_b294f59db4eb76d8f1a73763e43e261e_El_Cocinero_y_la_Cocinera.pdf">Agrupamientos:</strong> en gran grupo, por parejas y trabajo individualizado.<br /><strong>Tiempo:</strong> 8 sesiones.</p>
+<p style="text-align: left;">Iniciaremos la actividad con el visionado de la canción <a href="https://www.youtube.com/watch?v=AYv21I6eJqY" title="">" aprende a cocinar galletas".</a></p>
+<p>Se trabajará la receta de las galletas, cantidades ,lista de la compra, ingredientes, etc, para llegar a nuestro producto final, que es la elaboración de galletas.</p>
+<p>Nos valdremos también de la realización del material <a href="https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c/wish/LNV1Q7yym43DWmq3">"el cocinero y la cocinera".</a><br />Espacio requerido para realizar la actividad será el aula, panadería cercana al colegio  y locales del pueblo.<br />Recursos y herramientas implementadas en la misma son: Enlace a Pinterest, pizarra digital, videos de Youtube, libros de manualidades del centro.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/AYv21I6eJqY?si=ped4nyRHY1EuOYdL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozjjqio-4on0haa4i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: right;\"><strong title=\"5519933319_b294f59db4eb76d8f1a73763e43e261e_El_Cocinero_y_la_Cocinera.pdf\">Agrupamientos:</strong> en gran grupo, por parejas y trabajo individualizado.<br /><strong>Tiempo:</strong> 8 sesiones.</p>\n<p style=\"text-align: left;\">Iniciaremos la actividad con el visionado de la canción <a href=\"https://www.youtube.com/watch?v=AYv21I6eJqY\" title=\"\">\" aprende a cocinar galletas\".</a></p>\n<p>Se trabajará la receta de las galletas, cantidades ,lista de la compra, ingredientes, etc, para llegar a nuestro producto final, que es la elaboración de galletas.</p>\n<p>Nos valdremos también de la realización del material <a href=\"https://padlet.com/vsanmar975/el-cocinero-y-la-cocinera-ej87nso5gqvkef0c/wish/LNV1Q7yym43DWmq3\">\"el cocinero y la cocinera\".</a><br />Espacio requerido para realizar la actividad será el aula, panadería cercana al colegio  y locales del pueblo.<br />Recursos y herramientas implementadas en la misma son: Enlace a Pinterest, pizarra digital, videos de Youtube, libros de manualidades del centro.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/AYv21I6eJqY?si=ped4nyRHY1EuOYdL\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozjjqil-j03wp84ob</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozjjqil-j03wp84ob</odePageId>
+      <odeBlockId>block-1779534427406-tmrdbkr9c</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozjjqil-j03wp84ob</odePageId>
+          <odeBlockId>block-1779534427406-tmrdbkr9c</odeBlockId>
+          <odeIdeviceId>idevice-1779534427403-fxiq1wefz</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">El cocinero y la cocinera</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Iniciamos esta SdA sobre la cocina para que los niños adquieran los distintos saberes básicos a través de la cotidianeidad de la actividad en sí. Está situación surge porque a la panadera del pueblo le ha llegado una carta misteriosa de un cocinero llamado Remy, de la película de Ratatouille, dirigida a nuestra clase y nos la ha traído. Remy quiere aprender a cocinar y nos invita a aprender a cocinar con él.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Vanesa Sanchez Martin</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
